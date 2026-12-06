@@ -1,0 +1,40 @@
+<script>
+  const number1 = Number(prompt("masukkan nilai pertama :"));
+  const number2 = Number(prompt("masukkan nilai kedua :"));
+  let kalku = prompt("masukkan X, + , - , /");
+
+  //   alert(typeof number1);
+  //   function cekData(number1, number2) {
+  //     if (number1 === NaN || number2 === NaN) {
+  //       return;
+  //     }
+  //   }
+
+  //   cekData(number1, number2);
+
+  switch (kalku) {
+    case "+": {
+      const hasil = number1 + number2;
+      alert(`hasilnya adalah =  ${hasil}`);
+      break;
+    }
+
+    case "/": {
+      const hasil = number1 / number2;
+      alert(`hasilnya adalah =  ${hasil}`);
+      break;
+    }
+
+    case "-": {
+      const hasil = number1 - number2;
+      alert(`hasilnya adalah =  ${hasil}`);
+      break;
+    }
+
+    case "*": {
+      const hasil = number1 * number2;
+      alert(`hasilnya adalah =  ${hasil}`);
+      break;
+    }
+  }
+</script>
