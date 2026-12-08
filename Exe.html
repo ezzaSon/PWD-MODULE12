@@ -1,0 +1,17 @@
+//EXE 02 -- number 2
+
+<script>
+  let maxsize = 5;
+
+  function isiTampung(max) {
+    let tampung = [];
+    for (let i = 1; i <= max; i++) {
+      let masuk = prompt(`masukkan nilai anda:`);
+      tampung.push(masuk);
+    }
+    console.log(typeof tampung)
+    return tampung;
+  }
+
+  alert(isiTampung(maxsize));
+</script>
